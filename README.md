@@ -1,162 +1,199 @@
 
 # Hi, I'm Ousama Jelassi 👋
 
+### Junior Security Engineer | Cybersecurity | IT Operations | Digital Forensics
+
 <a href="https://www.linkedin.com/in/ousama-j-a8809328a/">
   <img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 ## 👨‍💻 About Me
 
-I am an IT professional transitioning into cybersecurity, with a background in IT operations, system support, and web development.
+I am a Junior Security Engineer transitioning from IT Operations into cybersecurity, bringing two years of professional experience in company-wide IT support, system troubleshooting, and web development.
 
-I am currently completing an intensive 400+ hour Cybersecurity Bootcamp at Ironhack, developing practical knowledge in SIEM monitoring, network defense, threat detection, digital forensics, and incident response.
+I am currently completing an intensive 400+ hour Cybersecurity Bootcamp at Ironhack, covering SIEM, EDR, threat detection, incident response, and digital forensics.
 
-My previous professional experience includes IT troubleshooting, researching secure enterprise network architectures, and developing web applications using PHP and Laravel, with a focus on user permissions and access control.
+My professional background includes maintaining IT systems, researching secure enterprise network architectures, and developing a web-based CRM using PHP, Laravel, and LLM technologies.
 
-I also complement my training with hands-on cybersecurity labs through TryHackMe, exploring network security, digital forensics, and security operations.
+I complement my professional experience with hands-on cybersecurity labs through TryHackMe, continuously developing my knowledge of network security, digital forensics, and security operations.
 
-I am passionate about understanding how systems work, identifying security risks, and contributing to building more secure environments.
+I am passionate about security engineering, investigating threats, protecting digital environments, and exploring the intersection between cybersecurity and artificial intelligence.
 
 ## 🎯 Objective
 
-To start my career as a **Junior Security Engineer**, applying my IT background and cybersecurity training to security monitoring, threat detection, incident investigation, and security improvement.
+To pursue a career as a **Junior Security Engineer**, combining my IT operations experience, development background, and cybersecurity training to contribute to security monitoring, threat detection, incident response, and secure system development.
 
 My main areas of interest include:
 
 - Security Operations and SIEM Monitoring
-- Threat Detection and Alert Investigation
+- Threat Detection and Incident Investigation
+- Endpoint Detection and Response (EDR)
 - Network Security and Traffic Analysis
 - Digital Forensics and Incident Response (DFIR)
-- Vulnerability Assessment and Application Security
+- Vulnerability Analysis and Application Security
 - Cloud Security and Identity Monitoring
 - Security Automation and Scripting
-- AI and Emerging Security Technologies
+- AI Security and Emerging Technologies
 
 ## 🛡️ Skills
 
 | Skill | Associated Project / Experience |
 |---|---|
-| SIEM & Security Event Analysis | [Detection Lab](YOUR-DETECTION-LAB-URL) |
-| Network Traffic Analysis | [Detection Lab](YOUR-DETECTION-LAB-URL) |
-| Threat Detection & Investigation | [Cybersecurity Labs](YOUR-TRYHACKME-URL) |
-| Network Security & TCP/IP | [Cybersecurity Labs](YOUR-TRYHACKME-URL) |
-| Digital Forensics Fundamentals | [Cybersecurity Labs](YOUR-TRYHACKME-URL) |
-| Application Security & Access Control | [Web Development Project](YOUR-WEB-PROJECT-URL) |
-| Incident Response Fundamentals | [SOC Automation Lab](YOUR-SOC-LAB-URL) |
-| Security Automation | [SOC Automation Lab](YOUR-SOC-LAB-URL) |
+| SIEM & Security Monitoring | [Ironhack Cybersecurity Training](YOUR-IRONHACK-LINK) |
+| Threat Detection & Analysis | [Cybersecurity Labs](YOUR-TRYHACKME-LINK) |
+| Network Traffic Analysis | [Network Security Labs](YOUR-TRYHACKME-LINK) |
+| Digital Forensics Fundamentals | [Cybersecurity Labs](YOUR-TRYHACKME-LINK) |
+| Network Architecture & TCP/IP | Enterprise Intranet Research |
+| Vulnerability Analysis | [Cybersecurity Labs](YOUR-TRYHACKME-LINK) |
+| Web Application Security | [Web Development Projects](YOUR-WEB-PROJECT-LINK) |
+| Access Control & User Permissions | CRM Development Experience |
+| IT Troubleshooting & System Support | Professional IT Operations Experience |
+| Scripting & Development | [Development Projects](YOUR-GITHUB-PROJECT-LINK) |
 
 ## 🧰 Tools & Technologies
 
 ### Network Security & Traffic Analysis
 
 <div>
-  <img src="https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Nmap-4682B4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/-Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/-Nmap-4682B4?style=for-the-badge" alt="Nmap" />
+  <img src="https://img.shields.io/badge/-Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/-Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
 </div>
 
 ### SIEM & Security Monitoring
 
 <div>
-  <img src="https://img.shields.io/badge/-Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk" />
 </div>
 
 ### Programming & Scripting
 
 <div>
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
-  <img src="https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/-Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </div>
 
-### Development & Version Control
+### Web Development & Version Control
 
 <div>
-  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
 
-## 📚 Frameworks & Methodologies
+## 📚 Security Frameworks & Concepts
 
-- MITRE ATT&CK – Currently developing knowledge
 - OWASP Top 10
-- TCP/IP Networking Fundamentals
-- Incident Response Fundamentals
-- Digital Forensics Fundamentals
+- TCP/IP and DNS Fundamentals
+- Cisco Routing and Switching Fundamentals
+- Firewall Fundamentals
+- SIEM and Security Monitoring
+- Threat Intelligence
+- Incident Response
+- Digital Forensics
+- Vulnerability Analysis
+
+## 🚀 Projects & Practical Experience
+
+### 1. Enterprise CRM Development
+
+**Focus:** PHP | Laravel | LLM Integration | Access Control
+
+Developed and deployed a web-based CRM application using PHP and Laravel, incorporating LLM technology.
+
+Key areas:
+- Web application development and deployment
+- User permissions and access control
+- Application functionality and system maintenance
+- Input validation and security best practices
+
+[View Project](YOUR-CRM-PROJECT-LINK)
+
+### 2. Enterprise Network & Secure Intranet Research
+
+**Focus:** Network Architecture | Cisco | TCP/IP | Network Security
+
+Evaluated and researched a secure enterprise Intranet solution, focusing on network architecture and infrastructure fundamentals.
+
+Key areas:
+- TCP/IP networking
+- Cisco routing and switching
+- Enterprise network architecture
+- Secure internal network design
+
+[View Project](YOUR-NETWORK-PROJECT-LINK)
+
+### 3. Cybersecurity Labs – TryHackMe
+
+**Focus:** Network Security | Threat Analysis | Digital Forensics
+
+Hands-on cybersecurity exercises and practical learning activities through TryHackMe.
+
+[View TryHackMe Profile](YOUR-TRYHACKME-LINK)
+
+### 4. Cybersecurity Training – Ironhack
+
+**Focus:** SIEM | EDR | Threat Detection | Incident Response | Digital Forensics
+
+An intensive 400+ hour cybersecurity training program combining theoretical foundations with practical laboratory exercises.
+
+Technologies and subjects covered:
+- Splunk
+- Wireshark
+- Nmap
+- Kali Linux
+- OWASP Top 10
+- Network Defense
+- Threat Analysis
+- Incident Response
 
 ## 🎓 Education & Certifications
 
 **Cybersecurity Intensive Bootcamp – Ironhack**
 - 400+ hours of intensive training
 - Network Defense and Threat Analysis
-- SIEM and Security Monitoring
-- Digital Forensics and Incident Response
-- Hands-on exercises with Splunk, Wireshark, Nmap and Kali Linux
+- SIEM and EDR Fundamentals
+- Incident Response and Digital Forensics
+- Practical security laboratories
 
 **CompTIA Security+**
 - Currently studying
 
+**Ironhack Certificate**
+
 **Bachelor's Degree – Marketing and Communications Management**
+- Strategic communication
+- Data-driven analysis
+- Brand management
 
 **Web Development Diploma (BAC+2)**
-- Full-stack development fundamentals
+- Full-stack web development
 - HTML, CSS, JavaScript, PHP and Laravel
-- GitHub and version control
+- Version control and GitHub workflows
 
 ## 💼 Professional Experience
 
-**IT & Operations Support**
-- Provided IT and system support, troubleshooting hardware and software issues.
-- Researched secure enterprise network architecture, including Cisco routing, switching and TCP/IP.
-- Developed a web-based CRM using PHP and Laravel.
-- Implemented user permissions and access controls.
-- Applied web security practices, including input validation and application maintenance.
+**IT & Marketing Operations Specialist | 2024–2026**
 
-**Web Development**
-- Developed and maintained business websites.
-- Worked with front-end and back-end technologies.
-- Applied fundamental web security principles.
+- Served as the primary contact for company-wide IT support.
+- Troubleshot daily hardware and software issues.
+- Maintained system stability and supported IT operations.
+- Evaluated and researched secure enterprise Intranet architecture.
+- Worked with Cisco routing, switching, and TCP/IP concepts.
+- Developed and deployed a web-based CRM using PHP, Laravel, and LLM technologies.
+- Maintained website performance, input validation, and security best practices.
 
-## 🚀 Projects
+**Web Development Intern | 2024**
 
-### 1. Detection Lab
-
-**Focus:** SIEM | Log Analysis | Network Monitoring | Threat Detection
-
-A practical cybersecurity laboratory focused on security monitoring, collecting and analyzing security events, and understanding threat detection techniques.
-
-[View Project](YOUR-DETECTION-LAB-URL)
-
-### 2. SOC Automation Lab
-
-**Focus:** SOAR | Incident Response | Security Automation
-
-A hands-on project exploring security operations workflows, incident handling, alert enrichment, and security automation.
-
-[View Project](YOUR-SOC-LAB-URL)
-
-### 3. Web Application Development & Security
-
-**Focus:** PHP | Laravel | Application Security | Access Control
-
-Developed a web-based CRM application using PHP and Laravel, implementing user permissions and access controls.
-
-[View Project](YOUR-WEB-PROJECT-URL)
-
-## 📖 Current Learning Focus
-
-- AWS and Azure Cloud Security
-- Cloud Logging and Identity Monitoring
-- Detection Engineering and Threat Hunting
-- Python and Security Automation
-- MITRE ATT&CK Framework
-- OWASP Top 10 for LLM Applications
-- AI Security and Emerging Threats
+- Built and launched business websites.
+- Managed website maintenance and optimization.
+- Applied input validation and user permission controls.
+- Performed cross-browser testing.
 
 ## 🌍 Languages
 
@@ -164,10 +201,23 @@ Developed a web-based CRM application using PHP and Laravel, implementing user p
 - English – Fluent
 - French – Fluent
 
+## 📖 Current Learning Focus
+
+Continuously expanding my cybersecurity knowledge in:
+
+- AWS and Azure Cloud Security
+- Cloud Logging and Identity Monitoring
+- Detection Engineering and Threat Hunting
+- Python, Bash and PowerShell
+- MITRE ATT&CK Framework
+- AI and LLM Application Security
+- OWASP Top 10 for LLM Applications
+- Security Automation and Incident Response
+
 ## 🤝 Let's Connect
 
-I am always interested in cybersecurity, security engineering, digital forensics, and continuous learning.
+I am always interested in cybersecurity, security engineering, digital forensics, and emerging technologies.
 
 <a href="https://www.linkedin.com/in/ousama-j-a8809328a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Connect_on_LinkedIn-0077b1?&style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
