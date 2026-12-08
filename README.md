@@ -1,5 +1,5 @@
 
-# Ousama Jelassi
+# Hi, I'm Ousama Jelassi 👋
 
 ### Junior Security Engineer
 **Threat Detection | Security Operations | Cloud Security | Incident Response**
