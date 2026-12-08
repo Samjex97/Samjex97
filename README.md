@@ -22,149 +22,128 @@ With a combination of IT infrastructure knowledge, application development exper
 
 My career objective is to grow as a **Junior Security Engineer**, contributing to security monitoring, detection engineering, cloud security, and incident investigation.
 
-## 🎯 Career Objective
+## 🎯 Current Focus
 
-To contribute to a security engineering team by applying my IT background and cybersecurity training to identify threats, investigate suspicious activity, improve security monitoring, and support incident response.
+- Building a strong foundation in Security Operations and SOC workflows.
+- Practicing network analysis and security investigation.
+- Learning SIEM concepts and log analysis.
+- Developing practical skills through TryHackMe labs.
+- Studying for the CompTIA Security+ certification.
 
-My professional development is focused on five key areas:
+### Future Learning Roadmap
 
-- **Threat Detection & Monitoring:** SIEM monitoring, security event analysis, log collection, and threat detection.
-- **Alert Triage & Investigation:** Investigating suspicious activities, analyzing security events, correlating information, and documenting findings.
-- **Detection Engineering & Automation:** Detection rules, security monitoring improvements, scripting, and workflow automation.
-- **Threat Hunting & Intelligence:** Understanding attack techniques, threat intelligence, vulnerabilities, and the MITRE ATT&CK framework.
-- **Incident Response:** Initial incident assessment, evidence collection, digital forensics, escalation, and response procedures.
+As I progress, I plan to explore:
 
-Additional areas of interest include AWS and Azure Cloud Security, identity monitoring, and AI/LLM application security.
+- Cloud Security fundamentals (AWS and Azure).
+- Cloud logging and monitoring.
+- Detection engineering and security automation.
+- AI and LLM security fundamentals.
 
-## 🛡️ Core Security Competencies
-
-### 1. Threat Detection & Security Monitoring
-
-- SIEM fundamentals and security monitoring with Splunk.
-- Security event and log analysis.
-- Network traffic monitoring and analysis.
-- Threat detection fundamentals.
-- Network protocols, TCP/IP, and DNS.
-- Understanding endpoint security and EDR concepts.
-
-### 2. Alert Triage & Investigation
-
-- Security event analysis and investigation fundamentals.
-- Identifying suspicious network activity.
-- Understanding common attack techniques.
-- Vulnerability analysis and threat intelligence.
-- Digital forensics fundamentals.
-- Technical documentation and troubleshooting.
-
-### 3. Detection Engineering & Automation
-
-- SIEM monitoring and detection fundamentals.
-- Security monitoring concepts and alert analysis.
-- Python scripting fundamentals.
-- Bash and PowerShell fundamentals.
-- PHP and Laravel application development.
-- LLM integration through web application development.
-
-### 4. Threat Hunting & Intelligence
-
-- Understanding network-based attack techniques.
-- Threat intelligence fundamentals.
-- Vulnerability identification and analysis.
-- OWASP Top 10.
-- MITRE ATT&CK framework — current learning focus.
-- AI and emerging cybersecurity threats.
-
-### 5. Incident Response & Digital Forensics
-
-- Incident response fundamentals.
-- Digital forensics training.
-- Security investigation methodologies.
-- Evidence analysis fundamentals.
-- IT troubleshooting and incident resolution.
-- Understanding security incidents and response procedures.
-
-## ☁️ Cloud & AI Security — Development Focus
-
-Currently expanding my knowledge in areas particularly relevant to modern SaaS security environments.
-
-**Cloud Security**
-- AWS security fundamentals.
-- AWS CloudTrail and cloud activity logging.
-- IAM and identity access management.
-- Azure security fundamentals.
-- Azure Activity Logs.
-- Cloud threat detection and monitoring.
-
-**AI & LLM Security**
-- OWASP Top 10 for LLM Applications.
-- Prompt injection and jailbreak techniques.
-- Sensitive data exposure.
-- Insecure output handling.
-- Security risks associated with LLM integrations.
-- MITRE ATLAS framework.
-
-## 🧰 Tools & Technologies
-
-### SIEM & Security Monitoring
-
-<div>
-  <img src="https://img.shields.io/badge/-Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk" />
-</div>
-
-### Network Security & Traffic Analysis
-
-<div>
-  <img src="https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/-Nmap-4682B4?style=for-the-badge" alt="Nmap" />
-  <img src="https://img.shields.io/badge/-Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/-Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-</div>
-
-### Programming & Scripting
-
-<div>
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/-Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-</div>
-
-### Web Development & Application Security
-
-<div>
-  <img src="https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</div>
-
-### Version Control
-
-<div>
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</div>
-
-
-## 📖 Current Learning Priorities
-
-My ongoing learning roadmap is focused on developing practical skills aligned with modern Security Engineering responsibilities:
-
-1. Cloud security fundamentals: AWS, Azure, IAM, and cloud logging.
-2. SIEM investigation and detection engineering.
-3. MITRE ATT&CK-based threat analysis.
-4. Python, Bash, and PowerShell for security automation.
-5. AI/LLM application security and OWASP LLM Top 10.
-6. Incident response procedures and digital forensics.
-
-## 🤝 Let's Connect
-
-Interested in Security Engineering, Threat Detection, Cloud Security, Incident Response, and emerging technologies.
-
-<a href="https://www.linkedin.com/in/ousama-j-a8809328a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+*These are learning objectives, not yet areas of professional experience.*
 
 ---
 
-## 🚀 Projects & Practical Labs
+## 🛠️ Technical Skills
 
+| Category | Skills & Technologies |
+|---|---|
+| IT Operations | Technical Support, Troubleshooting, System Support |
+| Networking | TCP/IP, Cisco Routing & Switching, Network Fundamentals |
+| Security Fundamentals | Threat Detection Concepts, Incident Response Fundamentals, Digital Forensics |
+| Security Tools | Wireshark, Nmap, Kali Linux, Burp Suite, Splunk |
+| Web Development | PHP, Laravel, CRM Development |
+| Cybersecurity Learning | TryHackMe, Hands-on Labs, Security Fundamentals |
+
+---
+
+## 📂 Cybersecurity Projects
+
+Here you can find my practical cybersecurity projects, lab investigations, and technical documentation.
+
+| Project | Description | Focus Area |
+|---|---|---|
+| [Project 01 – Network Traffic Analysis](./project-01-network-traffic-analysis/README.md) | Network traffic inspection and analysis using Wireshark. | Network Security |
+| [Project 02 – Network Scanning & Enumeration](./project-02-network-scanning/README.md) | Practical exploration of network scanning and enumeration concepts using Nmap. | Network Reconnaissance |
+| [Project 03 – SIEM & Log Analysis](./project-03-siem-log-analysis/README.md) | Learning SIEM concepts and investigating security events through log analysis. | Security Operations |
+| [Project 04 – TryHackMe Labs](./tryhackme-labs/README.md) | Notes and technical write-ups from completed cybersecurity labs. | Hands-on Learning |
+
+*Project links will be activated as I publish each project. Only completed exercises and documented results will be presented as finished projects.*
+
+---
+
+## 💼 Professional Experience
+
+### IT Operations / System Support
+**2024 – 2026**
+
+- Provided technical support and troubleshooting for company-wide IT systems.
+- Assisted users with hardware, software, and system-related issues.
+- Researched and evaluated secure enterprise Intranet architecture.
+- Worked with networking concepts, including TCP/IP and Cisco routing and switching.
+- Developed and deployed a web-based CRM using PHP, Laravel, and LLM technology.
+
+### Web Development Internship
+**2024**
+
+- Developed and maintained websites.
+- Worked on website optimization and troubleshooting.
+- Implemented input validation and user permission controls.
+- Gained practical experience in web application development.
+
+---
+
+## 🎓 Education & Certifications
+
+### Ironhack – Cybersecurity Bootcamp
+**400+ Hours**
+
+Practical training covering:
+
+- SIEM fundamentals
+- Endpoint Detection and Response (EDR)
+- Threat Detection
+- Incident Response
+- Digital Forensics
+- Network Security
+
+### CompTIA Security+
+Currently studying.
+
+### Additional Education
+- Bachelor's Degree in Marketing and Communications Management
+- Web Development Diploma – BAC+2
+
+---
+
+## 🌐 Hands-on Learning
+
+I use TryHackMe to strengthen my cybersecurity fundamentals through practical exercises and guided labs.
+
+My current learning journey focuses on:
+
+- Networking fundamentals
+- Linux fundamentals
+- Windows fundamentals
+- Cybersecurity concepts
+- Security tools and investigation basics
+
+I will progressively publish technical notes and write-ups based on labs I have completed.
+
+---
+
+## 🌍 Languages
+
+- Italian – Native
+- English – Fluent
+- French – Fluent
+
+---
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/ousama-j-a8809328a](https://www.linkedin.com/in/ousama-j-a8809328a/)
+- **GitHub:** [My GitHub Portfolio](https://github.com/YOUR-GITHUB-USERNAME)
+
+---
+
+*Always learning, building, and improving my cybersecurity skills.*
