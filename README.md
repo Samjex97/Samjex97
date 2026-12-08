@@ -144,52 +144,6 @@ Currently expanding my knowledge in areas particularly relevant to modern SaaS s
   <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
 
-## 💼 Professional Experience
-
-### IT & Marketing Operations Specialist
-**2024 – 2026**
-
-- Served as the primary point of contact for company-wide IT support.
-- Troubleshot hardware and software issues, maintaining system stability.
-- Evaluated and researched a secure enterprise Intranet solution.
-- Studied network architecture, Cisco routing, switching, and TCP/IP.
-- Developed and deployed a web-based CRM using PHP, Laravel, and LLM technologies.
-- Maintained website performance, input validation, and security best practices.
-
-### Web Development Intern
-**2024**
-
-- Built and launched business websites.
-- Managed website maintenance and optimization.
-- Implemented input validation and user permission controls.
-- Applied web security fundamentals to protect application assets.
-
-## 🎓 Education & Certifications
-
-**Cybersecurity Intensive Bootcamp — Ironhack**
-- 400+ hours of intensive training.
-- SIEM and EDR fundamentals.
-- Network defense and threat analysis.
-- Incident response and digital forensics.
-- Practical exercises with Splunk, Wireshark, Nmap, and Kali Linux.
-
-**Ironhack Certificate**
-
-**CompTIA Security+**
-- Currently studying.
-
-**Bachelor's Degree — Marketing and Communications Management**
-
-**Web Development Diploma (BAC+2)**
-- Full-stack web development.
-- PHP, Laravel, JavaScript, HTML, and CSS.
-- GitHub and version control.
-
-## 🌍 Languages
-
-- Italian — Native
-- English — Fluent
-- French — Fluent
 
 ## 📖 Current Learning Priorities
 
