@@ -62,20 +62,14 @@ Here you can find my practical cybersecurity projects, lab investigations, and t
 
 | Project | Description | Focus Area |
 |---|---|---|
-| [Project 01 – Network Traffic Analysis](./project-01-network-traffic-analysis/README.md) | Network traffic inspection and analysis using Wireshark. | Network Security |
-| [Project 02 – Network Scanning & Enumeration](./project-02-network-scanning/README.md) | Practical exploration of network scanning and enumeration concepts using Nmap. | Network Reconnaissance |
-| [Project 03 – SIEM & Log Analysis](./project-03-siem-log-analysis/README.md) | Learning SIEM concepts and investigating security events through log analysis. | Security Operations |
-| [Project 04 – TryHackMe Labs](./tryhackme-labs/README.md) | Notes and technical write-ups from completed cybersecurity labs. | Hands-on Learning |
-
-*Project links will be activated as I publish each project. Only completed exercises and documented results will be presented as finished projects.*
+| [**SOC Investigation Lab**](https://github.com/Samjex97/SOC-Investigation-Lab) | Hands-on SOC investigations involving SSH brute-force activity and a potential WordPress web shell, using Splunk log analysis. | Security Operations |
 
 ---
-
 
 ## 📫 Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/ousama-j-a8809328a](https://www.linkedin.com/in/ousama-j-a8809328a/)
-- **GitHub:** [My GitHub Portfolio](https://github.com/YOUR-GITHUB-USERNAME)
+- **GitHub:** [My GitHub Profile](https://github.com/Samjex97)
 
 ---
 
