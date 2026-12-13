@@ -30,7 +30,7 @@ Practical cybersecurity projects and technical investigations demonstrating my d
 | Project | Description | Focus Area |
 |---|---|---|
 | [**SOC Investigation Lab**](https://github.com/Samjex97/SOC-Investigation-Lab) | Hands-on SOC investigations involving SSH brute-force activity and a potential WordPress web shell, using Splunk log analysis. | SOC Operations · SIEM · Threat Detection |
-| [**Brooklyn99 — TryHackMe Penetration Testing Lab**](https://github.com/Samjex97/Brooklyn99) | Linux penetration testing assessment covering network reconnaissance, Nmap scanning, FTP enumeration, SSH authentication weaknesses, Linux privilege escalation, and steganography investigation. | Linux Security · Network Enumeration · Privilege Escalation |
+| [**Brooklyn99 - Penetration Testing Lab**](https://github.com/Samjex97/Brooklyn99-Linux-Penetration-Testing-Lab) | Linux penetration testing assessment covering network reconnaissance, Nmap scanning, FTP enumeration, SSH authentication weaknesses, Linux privilege escalation, and steganography investigation. | Linux Security · Network Enumeration · Privilege Escalation |
 
 ### 🔍 Project Highlights
 
