@@ -1,4 +1,3 @@
-
 # Hi, I'm Ousama Jelassi 👋
 
 ### Junior Security Engineer
@@ -22,6 +21,49 @@ With a combination of IT infrastructure knowledge, application development exper
 
 My career objective is to grow as a **Junior Security Engineer**, contributing to security monitoring, detection engineering, cloud security, and incident investigation.
 
+---
+
+## 🚀 Cybersecurity Projects & Hands-on Labs
+
+Practical cybersecurity projects and technical investigations demonstrating my developing skills in Security Operations, Linux security, network analysis, and vulnerability assessment.
+
+| Project | Description | Focus Area |
+|---|---|---|
+| [**SOC Investigation Lab**](https://github.com/Samjex97/SOC-Investigation-Lab) | Hands-on SOC investigations involving SSH brute-force activity and a potential WordPress web shell, using Splunk log analysis. | SOC Operations · SIEM · Threat Detection |
+| [**Brooklyn99 — TryHackMe Penetration Testing Lab**](https://github.com/Samjex97/Brooklyn99) | Linux penetration testing assessment covering network reconnaissance, Nmap scanning, FTP enumeration, SSH authentication weaknesses, Linux privilege escalation, and steganography investigation. | Linux Security · Network Enumeration · Privilege Escalation |
+
+### 🔍 Project Highlights
+
+**SOC Investigation Lab**
+- Analysis of security events using Splunk.
+- Investigation of suspicious SSH authentication activity.
+- Examination of potential web shell activity.
+- Log analysis and incident investigation.
+
+**Brooklyn99 — TryHackMe**
+- Network reconnaissance and service discovery with Nmap.
+- FTP and web service enumeration.
+- Investigation of weak SSH authentication.
+- Linux user and sudo permission analysis.
+- Privilege escalation vulnerability assessment.
+- Steganography and hidden-data investigation.
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Skills & Technologies |
+|---|---|
+| IT Operations | Technical Support, Troubleshooting, System Support |
+| Networking | TCP/IP, Cisco Routing & Switching, Network Fundamentals |
+| Security Fundamentals | Threat Detection Concepts, Incident Response Fundamentals, Digital Forensics |
+| Security Tools | Wireshark, Nmap, Kali Linux, Burp Suite, Splunk |
+| Linux Security | Linux Administration, SSH, FTP, Permissions, Sudo Analysis |
+| Web Development | PHP, Laravel, CRM Development |
+| Cybersecurity Learning | TryHackMe, Hands-on Labs, Security Fundamentals |
+
+---
+
 ## 🎯 Current Focus
 
 - Building a strong foundation in Security Operations and SOC workflows.
@@ -43,34 +85,15 @@ As I progress, I plan to explore:
 
 ---
 
-## 🛠️ Technical Skills
-
-| Category | Skills & Technologies |
-|---|---|
-| IT Operations | Technical Support, Troubleshooting, System Support |
-| Networking | TCP/IP, Cisco Routing & Switching, Network Fundamentals |
-| Security Fundamentals | Threat Detection Concepts, Incident Response Fundamentals, Digital Forensics |
-| Security Tools | Wireshark, Nmap, Kali Linux, Burp Suite, Splunk |
-| Web Development | PHP, Laravel, CRM Development |
-| Cybersecurity Learning | TryHackMe, Hands-on Labs, Security Fundamentals |
-
----
-
-## 📂 Cybersecurity Projects
-
-Here you can find my practical cybersecurity projects, lab investigations, and technical documentation.
-
-| Project | Description | Focus Area |
-|---|---|---|
-| [**SOC Investigation Lab**](https://github.com/Samjex97/SOC-Investigation-Lab) | Hands-on SOC investigations involving SSH brute-force activity and a potential WordPress web shell, using Splunk log analysis. | Security Operations |
-
----
-
 ## 📫 Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/ousama-j-a8809328a](https://www.linkedin.com/in/ousama-j-a8809328a/)
-- **GitHub:** [My GitHub Profile](https://github.com/Samjex97)
+- **GitHub:** [github.com/Samjex97](https://github.com/Samjex97)
 
 ---
 
-*Always learning, building, and improving my cybersecurity skills.*
+<div align="center">
+
+**Always learning, building, and improving my cybersecurity skills.**
+
+</div>
