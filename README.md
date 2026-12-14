@@ -1,7 +1,7 @@
 # Hi, I'm Ousama Jelassi 👋
 
 ### Junior Security Engineer
-**Threat Detection | Security Operations | Cloud Security | Incident Response**
+**Threat Detection | Security Operations | Incident Response**
 
 <a href="https://www.linkedin.com/in/ousama-j-a8809328a/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
