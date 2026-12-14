@@ -25,20 +25,42 @@ My career objective is to grow as a **Junior Security Engineer**, contributing t
 
 ## 🚀 Cybersecurity Projects & Hands-on Labs
 
-Practical cybersecurity projects and technical investigations demonstrating my developing skills in Security Operations, Linux security, network analysis, and vulnerability assessment.
+Practical cybersecurity projects and technical investigations demonstrating my developing skills in Security Operations, Detection Engineering, Linux security, network analysis, and vulnerability assessment.
+
+### 🛡️ SOC Investigation & Detection Engineering
+
+Projects focused on security monitoring, SIEM investigations, threat detection, log analysis, and detection engineering.
 
 | Project | Description | Focus Area |
 |---|---|---|
+| [**Critical Condition Detection Engineering with Splunk**](https://github.com/Samjex97/Critical-Condition-Detection-Engineering-with-Splunk) | Practical detection engineering project using Splunk to develop and investigate security detection scenarios through log analysis and detection logic. | Splunk · SIEM · Detection Engineering |
 | [**SOC Investigation Lab**](https://github.com/Samjex97/SOC-Investigation-Lab) | Hands-on SOC investigations involving SSH brute-force activity and a potential WordPress web shell, using Splunk log analysis. | SOC Operations · SIEM · Threat Detection |
-| [**Brooklyn99 - Penetration Testing Lab**](https://github.com/Samjex97/Brooklyn99-Linux-Penetration-Testing-Lab) | Linux penetration testing assessment covering network reconnaissance, Nmap scanning, FTP enumeration, SSH authentication weaknesses, Linux privilege escalation, and steganography investigation. | Linux Security · Network Enumeration · Privilege Escalation |
 
-### 🔍 Project Highlights
+### 🔍 SOC Project Highlights
+
+**Critical Condition Detection Engineering with Splunk**
+- Practical implementation of security detection logic using Splunk.
+- Development of detection engineering skills.
+- Security event analysis and investigation.
+- Hands-on experience with SIEM-based detection workflows.
 
 **SOC Investigation Lab**
 - Analysis of security events using Splunk.
 - Investigation of suspicious SSH authentication activity.
 - Examination of potential web shell activity.
 - Log analysis and incident investigation.
+
+---
+
+### 🎯 Penetration Testing & Offensive Security
+
+Hands-on penetration testing labs focused on network reconnaissance, service enumeration, Linux security, vulnerability assessment, and privilege escalation.
+
+| Project | Description | Focus Area |
+|---|---|---|
+| [**Brooklyn99 - Penetration Testing Lab**](https://github.com/Samjex97/Brooklyn99-Linux-Penetration-Testing-Lab) | Linux penetration testing assessment covering network reconnaissance, Nmap scanning, FTP enumeration, SSH authentication weaknesses, Linux privilege escalation, and steganography investigation. | Linux Security · Network Enumeration · Privilege Escalation |
+
+### 🔍 Penetration Testing Project Highlights
 
 **Brooklyn99 — TryHackMe**
 - Network reconnaissance and service discovery with Nmap.
@@ -58,6 +80,7 @@ Practical cybersecurity projects and technical investigations demonstrating my d
 | Networking | TCP/IP, Cisco Routing & Switching, Network Fundamentals |
 | Security Fundamentals | Threat Detection Concepts, Incident Response Fundamentals, Digital Forensics |
 | Security Tools | Wireshark, Nmap, Kali Linux, Burp Suite, Splunk |
+| SIEM & Detection | Splunk, Log Analysis, Detection Engineering Fundamentals |
 | Linux Security | Linux Administration, SSH, FTP, Permissions, Sudo Analysis |
 | Web Development | PHP, Laravel, CRM Development |
 | Cybersecurity Learning | TryHackMe, Hands-on Labs, Security Fundamentals |
@@ -69,6 +92,7 @@ Practical cybersecurity projects and technical investigations demonstrating my d
 - Building a strong foundation in Security Operations and SOC workflows.
 - Practicing network analysis and security investigation.
 - Learning SIEM concepts and log analysis.
+- Developing practical skills in Detection Engineering.
 - Developing practical skills through TryHackMe labs.
 - Studying for the CompTIA Security+ certification.
 
@@ -78,7 +102,7 @@ As I progress, I plan to explore:
 
 - Cloud Security fundamentals (AWS and Azure).
 - Cloud logging and monitoring.
-- Detection engineering and security automation.
+- Advanced detection engineering and security automation.
 - AI and LLM security fundamentals.
 
 *These are learning objectives, not yet areas of professional experience.*
