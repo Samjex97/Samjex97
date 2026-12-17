@@ -35,7 +35,7 @@ Projects focused on security monitoring, SIEM investigations, threat detection, 
 |---|---|---|
 | [**Critical Condition Detection Engineering with Splunk**](https://github.com/Samjex97/Critical-Condition-Detection-Engineering-with-Splunk) | Practical detection engineering project using Splunk to develop and investigate security detection scenarios through log analysis and detection logic. | Splunk · SIEM · Detection Engineering |
 | [**SOC Investigation Lab**](https://github.com/Samjex97/SOC-Investigation-Lab) | Hands-on SOC investigations involving SSH brute-force activity and a potential WordPress web shell, using Splunk log analysis. | SOC Operations · SIEM · Threat Detection |
-
+| [**Aurora Retail Group – SOC Investigation**](https://github.com/Samjex97/SOC-Investigation-Aurora-Retail) | Investigation of suspicious service account activity using Splunk, Windows Security Event Logs, and Zeek. Analysis of authentication events, privileged group membership changes, RDP activity, and network connections. | Splunk · SIEM · Windows Security · Zeek · Incident Response |
 ### 🔍 SOC Project Highlights
 
 **Critical Condition Detection Engineering with Splunk**
